@@ -2,3 +2,8 @@
 .venv/
 __pycache__/
 *.pyc
+
+# Blender autosave backups
+*.blend1
+# Rendered frame sequences (reproducible; MP4s are kept)
+outputs/*_frames/
